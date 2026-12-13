@@ -20,7 +20,7 @@
     "http-server": "13.0.0"
   },
   "devDependencies": {
-    "@chialab/esbuild-plugin-html": "0.8.13",
+    "@chialab/esbuild-plugin-html": "0.19.2",
     "esbuild": "0.12.15",
     "roboter": "11.7.7"
   }
